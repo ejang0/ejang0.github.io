@@ -1,4 +1,5 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
 .work h2{font-size:clamp(22px,2.4vw,34px)!important;font-weight:500!important}
 .work h2::after{content:"";display:block;height:14px;margin:30px 0 0}
 .work header{margin-bottom:27px!important}
@@ -342,7 +343,7 @@ footer{padding-top:40px}
 .dd:hover .ddmenu,.dd:focus-within .ddmenu{opacity:1;visibility:visible;transform:none;transition:opacity .18s,transform .18s}
 .ddmenu a{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:baseline;padding:9px 0;text-decoration:none!important;color:var(--ink)}
 .ddmenu .n,.ddmenu .yy{color:var(--mute);font-size:10.5px}
-.ddmenu .tt{font-family:"Inter Tight","Pretendard",sans-serif;font-size:14px;font-weight:500;letter-spacing:-.02em;text-transform:uppercase}
+.ddmenu .tt{font-family:"Inter Tight","Pretendard","Pretendard Variable",sans-serif;font-size:14px;font-weight:500;letter-spacing:-.02em;text-transform:uppercase}
 .ddmenu a:hover .tt{text-decoration:underline;text-underline-offset:4px}
 
 /* ===== v8b: full-width editorial menu ===== */
@@ -362,19 +363,19 @@ body:has(.dd:hover)::before{content:"";position:fixed;inset:0;background:rgba(25
 @media (max-width:900px){.ddmenu{grid-template-columns:1fr 1fr}}
 
 /* ===== v7: Korean = Pretendard ===== */
-:root{--f-body:"Pretendard","Inter Tight",system-ui,sans-serif;--f-serif:"Inter Tight","Pretendard",system-ui,sans-serif;--f-display:var(--f-serif);--f-mono:"Inter Tight","Pretendard",system-ui,sans-serif}
+:root{--f-body:"Pretendard","Pretendard Variable","Inter Tight",system-ui,sans-serif;--f-serif:"Inter Tight","Pretendard","Pretendard Variable",system-ui,sans-serif;--f-display:var(--f-serif);--f-mono:"Inter Tight","Pretendard","Pretendard Variable",system-ui,sans-serif}
 body{font-family:var(--f-body);letter-spacing:-.01em}
-.hero h1{font-family:"Inter Tight","Pretendard",sans-serif!important;font-weight:600!important;letter-spacing:-.04em!important}
-.about .name .ko{font-family:"Pretendard",sans-serif;font-weight:500}
-.note .pull{font-family:"Pretendard",sans-serif;font-weight:600;letter-spacing:-.035em}
-.pcard .t,.work h2,.seq b{font-family:"Inter Tight","Pretendard",sans-serif}
-.docbtn,.work h2 small{font-family:"Pretendard",sans-serif}
+.hero h1{font-family:"Inter Tight","Pretendard","Pretendard Variable",sans-serif!important;font-weight:600!important;letter-spacing:-.04em!important}
+.about .name .ko{font-family:"Pretendard","Pretendard Variable",sans-serif;font-weight:500}
+.note .pull{font-family:"Pretendard","Pretendard Variable",sans-serif;font-weight:600;letter-spacing:-.035em}
+.pcard .t,.work h2,.seq b{font-family:"Inter Tight","Pretendard","Pretendard Variable",sans-serif}
+.docbtn,.work h2 small{font-family:"Pretendard","Pretendard Variable",sans-serif}
 
 /* ===== v4 content: stats strip ===== */
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:44px 0 0;max-width:980px}
 .stats div{min-width:0}
 .stats dt{color:var(--mute);margin-bottom:8px}
-.stats dd{margin:0;font-family:"Inter Tight","Pretendard",sans-serif;font-weight:600;font-size:clamp(18px,1.8vw,26px);letter-spacing:-.035em;line-height:1.15}
+.stats dd{margin:0;font-family:"Inter Tight","Pretendard","Pretendard Variable",sans-serif;font-weight:600;font-size:clamp(18px,1.8vw,26px);letter-spacing:-.035em;line-height:1.15}
 .stats dd small{display:block;font-weight:400;font-size:12px;letter-spacing:.06em;color:var(--mute);margin-top:6px;text-transform:uppercase}
 @media (max-width:640px){.stats{grid-template-columns:1fr 1fr;gap:20px}}
 
@@ -392,7 +393,7 @@ body{font-family:var(--f-body);letter-spacing:-.01em}
 
 <div class="wrap">
   <header class="top">
-    <span class="mono issue">Short-form · Video · K-POP</span>
+    <span class="mono issue">Short-form · Video</span>
     <a class="who" href="#">Jang Eunseo</a>
     <nav class="mono"><div class="dd"><a href="#work" class="ddbtn">Work</a><div class="ddmenu" role="menu"><a href="#/fan"><span class="n">01</span><span class="tt">YouTube Shorts</span><span class="yy">2026</span></a><a href="#/reels"><span class="n">02</span><span class="tt">Reels</span><span class="yy">2026</span></a><a href="#/longform"><span class="n">03</span><span class="tt">Long-form</span><span class="yy">2026</span></a><a href="#/thumbnail"><span class="n">04</span><span class="tt">Thumbnail</span><span class="yy">2026</span></a><a href="#/mv"><span class="n">05</span><span class="tt">케익의 평화 Music Video</span><span class="yy">2025</span></a><a href="#/otr"><span class="n">06</span><span class="tt">OFF THE RECORD</span><span class="yy">2026</span></a></div></div><a href="#about">About</a></nav>
   </header>
@@ -401,7 +402,7 @@ body{font-family:var(--f-body);letter-spacing:-.01em}
     <div class="lede">
       
       <h1>숏폼 콘텐츠 포트폴리오
-        <span class="en">Short-form · K-POP · Video Content</span></h1>
+        <span class="en">Short-form · Video Content</span></h1>
       <p>숏폼 콘텐츠 기획 · 편집</p>
     </div>
   </section>
